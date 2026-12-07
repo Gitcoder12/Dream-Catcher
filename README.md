@@ -1,5 +1,27 @@
 # Dream-Catcher
 
+<!-- BOOK-NAV-START -->
+## Contents
+
+| Chapter | Type |
+|---|---|
+| 01 · [What is here](#what-is-here) | Chapter |
+| 02 · [Data](#data) | Chapter |
+| 03 · [Updates](#updates) | Chapter |
+| 04 · [Accuracy rules](#accuracy-rules) | Chapter |
+| 05 · [Engineering Audit & Handover — 2026-11-17](#engineering-audit-handover-2026-11-17) | Chapter |
+| 06 · [Confirmed findings](#confirmed-findings) | Section |
+| 07 · [Next actions](#next-actions) | Section |
+| 08 · [Examples Used](#examples-used) | Chapter |
+| 09 · [Comparison with Existing Open-Source Projects and Resources](#comparison-with-existing-open-source-projects-and-resources) | Chapter |
+| 10 · [Where Dream-Catcher is different](#where-dream-catcher-is-different) | Section |
+| 11 · [Where established resources are stronger](#where-established-resources-are-stronger) | Section |
+| 12 · [Evidence and privacy requirements](#evidence-and-privacy-requirements) | Section |
+<!-- BOOK-NAV-END -->
+
+---
+
+
 A simple tracker of companies I want to work for.
 
 I use it to research companies, follow their public work, find official career pages, prepare for interviews, and connect my public projects to the skills they may need.
@@ -97,8 +119,3 @@ Job lists and interview handbooks have broader community contributions and conte
 ### Evidence and privacy requirements
 Keep company updates linked to official or clearly attributed sources, label feed items for human review, and never infer that a job is open from a careers page alone. Do not invent recruiter identities or publish private repository information. Project-fit notes are hypotheses, not endorsements or evidence of employer interest. This is a workflow comparison, not a job-placement benchmark.
 
----
-
-## Repository navigation
-
-[Alphabetical file index](FILE_INDEX.md)
