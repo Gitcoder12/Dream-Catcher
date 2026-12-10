@@ -16,6 +16,8 @@ I use it to research companies, follow their public work, find official career p
 - [People](data/people.csv) — public leaders and credited project contributors.
 - [Recruiters](data/recruiters.csv) — named recruiters only when verified.
 - [Project fit](repo-fit.md) — cross-company mapping between active public projects and company work.
+- [Ecosystem intelligence fabric](docs/ECOSYSTEM_INTELLIGENCE_FABRIC.md) — shared MCP, live-source, lightweight-model and RAG architecture for the portfolio.
+- [Ecosystem watchlist](data/ecosystem_watchlist.csv) — AI tooling, MCP, RAG and compact-model candidates to monitor.
 
 ## Data
 
