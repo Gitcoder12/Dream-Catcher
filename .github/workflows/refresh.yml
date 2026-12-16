@@ -19,7 +19,7 @@ jobs:
       - name: Check out the single review branch
         uses: actions/checkout@v4
         with:
-          ref: research/social-company-import-foundation
+          ref: unified
           persist-credentials: true
 
       - name: Set up Python
@@ -38,7 +38,7 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add data/repos.csv data/updates.csv data/refresh_status.csv
             git commit -m "chore: refresh public company and repository data"
-            git push origin HEAD:research/social-company-import-foundation
+            git push origin HEAD:unified
           else
             echo "No public data changes."
           fi
