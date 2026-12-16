@@ -36,7 +36,7 @@ The interview questions are original company-aligned practice prompts. They are 
 
 The refresh script updates public repository metadata and reads configured official company RSS/Atom feeds. New feed items are marked for review and their original links are kept. Companies without a verified feed remain on the manual source list; the updater does not invent updates.
 
-The scheduled GitHub Actions workflow runs daily after it is enabled on the default branch. Eleven official RSS/Atom feeds are enabled; the remaining company pages are checked manually until a reliable feed is confirmed. It writes only to the existing review branch, never to `main`.
+Eleven official RSS/Atom feeds are enabled; the remaining company pages are checked manually until a reliable feed is confirmed. The refresh workflow version on `unified` checks out and writes only to `unified`, and its offline test suite runs on pushes and pull requests. GitHub scheduled events execute the workflow definition from the repository's default branch; because this change is on `unified` and no merge to `main` has been approved, the updated daily schedule is not active yet. Until then, use `workflow_dispatch` and select the `unified` branch to run this version manually.
 
 ## Accuracy rules
 
