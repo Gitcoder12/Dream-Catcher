@@ -1,0 +1,25 @@
+name: Dream-Catcher Refresh Tests
+
+on:
+  push:
+    branches: [main, unified]
+  pull_request:
+    branches: [main, unified]
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile refresh script and tests
+        run: python -m compileall -q scripts tests
+      - name: Run offline fixture tests
+        run: python -m unittest discover -s tests -v
