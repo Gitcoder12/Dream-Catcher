@@ -26,6 +26,7 @@ OWNER = "Gitcoder12"
 TODAY = date.today().isoformat()
 USER_AGENT = "Dream-Catcher-Research-Refresh/1.0"
 MAX_FEED_ITEMS = 20
+MAX_RESPONSE_BYTES = 5_000_000
 TIMEOUT = 25
 
 UPDATE_FIELDS = [
@@ -49,7 +50,12 @@ def fetch_bytes(url: str, accept: str = "*/*") -> bytes:
         headers={"User-Agent": USER_AGENT, "Accept": accept}
     )
     with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
-        return response.read(5_000_001)
+        payload = response.read(MAX_RESPONSE_BYTES + 1)
+    if len(payload) > MAX_RESPONSE_BYTES:
+        raise ValueError(
+            f"Source response exceeded the {MAX_RESPONSE_BYTES}-byte safety limit."
+        )
+    return payload
 
 
 def read_csv(path: Path) -> list[dict[str, str]]:
