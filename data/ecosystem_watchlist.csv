@@ -1,0 +1,17 @@
+category,name,scope,official_or_primary_source,why_track,initial_weight_class,verification
+protocol,Model Context Protocol Registry,server discovery,https://registry.modelcontextprotocol.io/,Discover MCP servers and versions,,verify server owner and permissions
+mcp-framework,FastMCP,Python MCP server/client framework,https://gofastmcp.com/,Build typed MCP tools and resources,,verify current release and API
+local-inference,Ollama,local model runtime,https://ollama.com/blog,Model availability and local runtime changes,,verify model tags and hardware
+local-inference,llama.cpp,CPU/GPU quantized inference,https://github.com/ggml-org/llama.cpp/releases,GGUF runtime and quantization support,,verify release notes
+serving,vLLM,high-throughput model serving,https://github.com/vllm-project/vllm/releases,Serving and hardware support,,verify release notes
+gateway,LiteLLM,unified model gateway,https://github.com/BerriAI/litellm/releases,Provider routing and failover,,verify provider support and license
+vector-search,Qdrant,vector and hybrid retrieval,https://qdrant.tech/documentation/,Hybrid search and reranking,,verify feature availability
+document-ingestion,Docling,document parsing,https://github.com/docling-project/docling/releases,PDF and office-document ingestion,,verify supported formats
+rag-framework,LlamaIndex,RAG data connectors,https://github.com/run-llama/llama_index/releases,Data ingestion and retrieval workflows,,verify package compatibility
+rag-framework,Haystack,RAG and agent pipelines,https://github.com/deepset-ai/haystack/releases,Composable retrieval pipelines,,verify package compatibility
+prompt-optimisation,DSPy,programmatic LLM optimisation,https://github.com/stanfordnlp/dspy/releases,Optimise prompts and LLM programs,,verify current adapters
+rag-evaluation,RAGAS,RAG evaluation,https://github.com/explodinggradients/ragas/releases,Measure retrieval and answer quality,,verify metric definitions
+observability,Langfuse,LLM tracing and evaluation,https://github.com/langfuse/langfuse/releases,Trace latency quality and cost,,verify deployment/licensing
+small-model,Qwen3.5 0.8B,ultra-small language model,https://huggingface.co/models?search=Qwen3.5,Classifier and low-memory draft candidate,under-1B,verify exact model card and quantization
+small-model,MiniCPM5 2.5B,compact language model,https://huggingface.co/models?search=MiniCPM5,Small general-purpose model candidate,1-3B,verify exact model card and quantization
+small-model,FrogNano 4.7B,compact language model,https://huggingface.co/models?search=FrogNano,Small model candidate,3-5B,verify exact model card and quantization
